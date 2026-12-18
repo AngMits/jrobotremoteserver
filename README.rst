@@ -37,4 +37,4 @@ License
 jrobotremoteserver is open source software provided under under `Apache License
 2.0`__.
 
-__ http://apache.org/licenses/LICENSE-2.0
+__ https://apache.org/licenses/LICENSE-2.0
